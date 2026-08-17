@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int a,b,c,d,e,f;
+    printf("enter two numbers: ");
+    scanf("%d%d", &a,&b);
+    c=a+b;
+    d=a-b;
+    e=a*b;
+    printf("%d + %d = %d\n", a,b,c);
+    printf("%d -%d = %d\n",a,b,d);
+    printf("%d * %d = %d\n", a,b,e);
+    if (b!=0)
+    {
+        f=a/b;
+        printf(" %d / %d = %d\n", a,b,f);
+    }
+    else
+    {
+        printf(" not valid divide by zero");
+    }
+}
